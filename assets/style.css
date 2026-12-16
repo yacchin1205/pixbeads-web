@@ -58,3 +58,9 @@ article small{color:#506276}
  .gallery{width:100%;gap:4%}
  .gallery figcaption{font-size:13px;margin-top:12px}
 }
+.guide .topics{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px}
+.guide section{scroll-margin-top:18px;border-top:1px solid #c9d7df;margin-top:32px}
+.guide section h2{margin-top:20px}
+.guide section img{display:block;margin:18px auto;width:min(100%,420px);height:auto}
+.guide ol{padding-left:1.6em}
+.guide li+li{margin-top:8px}

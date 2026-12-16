@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220">
+  <rect width="340" height="220" rx="18" fill="#eaf6f7"/>
+  <defs>
+    <g id="bead" stroke-width="1.5">
+      <rect x="-23" y="0" width="46" height="59" rx="9"/>
+      <path d="M-16 8V50" stroke="white" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+    </g>
+    <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3" markerHeight="3" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#b32257"/></marker>
+  </defs>
+  <path d="M115 151V138Q115 129 124 129H156Q165 129 165 138V151 M175 151V138Q175 129 184 129H221Q230 129 230 138V151" fill="none" stroke="#506276" stroke-width="4"/>
+  <use href="#bead" x="110" y="148" fill="#d4e1eb" stroke="#879bad"/>
+  <use href="#bead" x="170" y="148" fill="#d4e1eb" stroke="#879bad"/>
+  <use href="#bead" x="230" y="148" fill="#d4e1eb" stroke="#879bad"/>
+  <use href="#bead" x="140" y="40" fill="#ffd398" stroke="#c88a43"/>
+  <text x="96" y="77" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#162b49">A</text>
+  <use href="#bead" x="200" y="40" fill="#ffd398" stroke="#c88a43"/>
+  <text x="244" y="77" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#162b49">B</text>
+  <path d="M104 148V130Q104 115 118 115Q147 115 147 99V41Q147 28 160 28H177Q190 28 190 41V131C190 146 202 146 202 131V35" fill="none" stroke="#126899" stroke-width="4" stroke-linecap="round"/>
+  <path d="M185 129H195" stroke="#eaf6f7" stroke-width="8"/>
+  <path d="M184 129H196" stroke="#506276" stroke-width="4"/>
+  <path d="M202 35Q202 12 183 12H148Q132 12 132 30V92" fill="none" stroke="#b32257" stroke-width="4" stroke-linecap="round" marker-end="url(#tip)"/>
+  <path d="M132 99Q132 111 149 111H201Q213 111 213 98V37" fill="none" stroke="#eaf6f7" stroke-width="8"/>
+  <path d="M132 99Q132 111 149 111H201Q213 111 213 98V37" fill="none" stroke="#b32257" stroke-width="4" stroke-linecap="round" marker-end="url(#tip)"/>
+</svg>
