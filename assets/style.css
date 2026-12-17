@@ -16,7 +16,8 @@ nav a,footer a{color:inherit;text-decoration:none}
 h1{font-size:clamp(36px,4.25vw,60px);letter-spacing:-.045em;line-height:1.28;margin:20px 0 24px}
 .hero h1{font-size:clamp(42px,5.4vw,72px);letter-spacing:-.03em}
 .intro{max-width:26em;font-size:19px;line-height:1.9}
-.release{margin-top:18px;font-size:15px;font-weight:600;color:var(--green);text-wrap:balance}
+.app-store{display:inline-block;margin-top:24px;vertical-align:top}
+.app-store img{display:block}
 .art{position:relative;width:35%;flex-shrink:0;text-align:center}
 .art img{width:78%;display:block;margin:auto;transform:rotate(7deg);border-radius:23%;box-shadow:0 18px 34px #12446238,0 3px 5px #0b4d6b22;position:relative}
 .art svg{position:absolute;width:170%;left:-35%;top:0;height:110%}
