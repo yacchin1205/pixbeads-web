@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="143" viewBox="0 0 232 143">
+  <defs>
+    <rect id="bead" x=".45" y=".45" width="12.1" height="15.1" rx="2.8" stroke="#162b49" stroke-opacity=".18" stroke-width=".65"/>
+  </defs>
+  <use href="#bead" x="26" y="71" fill="#1c72db"/>
+  <use href="#bead" x="39" y="63" fill="#1c72db"/>
+  <use href="#bead" x="52" y="71" fill="#1c72db"/>
+  <use href="#bead" x="65" y="63" fill="#1c72db"/>
+  <use href="#bead" x="78" y="71" fill="#1c72db"/>
+  <use href="#bead" x="104" y="71" fill="#1c72db"/>
+  <use href="#bead" x="117" y="63" fill="#1c72db"/>
+  <use href="#bead" x="0" y="87" fill="#1c72db"/>
+  <use href="#bead" x="13" y="79" fill="#1c72db"/>
+  <use href="#bead" x="26" y="87" fill="#000000"/>
+  <use href="#bead" x="39" y="79" fill="#1c72db"/>
+  <use href="#bead" x="52" y="87" fill="#1c72db"/>
+  <use href="#bead" x="65" y="79" fill="#1c72db"/>
+  <use href="#bead" x="78" y="87" fill="#1c72db"/>
+  <use href="#bead" x="91" y="79" fill="#1c72db"/>
+  <use href="#bead" x="104" y="87" fill="#1c72db"/>
+  <use href="#bead" x="117" y="79" fill="#1c72db"/>
+  <use href="#bead" x="0" y="103" fill="#1c72db"/>
+  <use href="#bead" x="13" y="95" fill="#1c72db"/>
+  <use href="#bead" x="26" y="103" fill="#c2c2c2"/>
+  <use href="#bead" x="39" y="95" fill="#c2c2c2"/>
+  <use href="#bead" x="52" y="103" fill="#1c72db"/>
+  <use href="#bead" x="65" y="95" fill="#1c72db"/>
+  <use href="#bead" x="78" y="103" fill="#1c72db"/>
+  <use href="#bead" x="91" y="95" fill="#1c72db"/>
+  <use href="#bead" x="104" y="103" fill="#1c72db"/>
+  <use href="#bead" x="117" y="95" fill="#1c72db"/>
+  <use href="#bead" x="13" y="111" fill="#001986"/>
+  <use href="#bead" x="26" y="119" fill="#001986"/>
+  <use href="#bead" x="39" y="111" fill="#001986"/>
+  <use href="#bead" x="52" y="119" fill="#001986"/>
+  <use href="#bead" x="65" y="111" fill="#001986"/>
+  <use href="#bead" x="78" y="119" fill="#001986"/>
+  <use href="#bead" x="91" y="111" fill="#001986"/>
+  <use href="#bead" x="104" y="119" fill="#1c72db"/>
+  <use href="#bead" x="117" y="111" fill="#1c72db"/>
+  <use href="#bead" x="39" y="127" fill="#001986"/>
+  <use href="#bead" x="65" y="127" fill="#001986"/>
+  <use href="#bead" x="117" y="127" fill="#1c72db"/>
+</svg>
