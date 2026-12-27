@@ -42,7 +42,10 @@ article small{color:#506276}
 .feature{display:grid;grid-template-columns:40% 52%;align-items:center;justify-content:space-between;padding:64px max(5%,calc((100% - 1060px)/2))}
 .feature:nth-of-type(even){background:#e8f6fd;grid-template-columns:52% 40%}
 .feature:nth-of-type(even) .copy{grid-column:2;grid-row:1}
-.copy svg{width:110px;height:66px}
+.copy img{width:165px;height:99px}
+/* Match the bead scale to the 232-unit height of octopus-fish.svg. */
+.copy .flowers{transform:scale(calc(143 / 232))}
+.copy .cream-soda{transform:translate(10px,-9px) scale(calc(325 / 232))}
 .copy h2{font-size:clamp(24px,2.2vw,30px);text-wrap:balance}
 .copy p{margin-top:16px;color:#344c65;text-wrap:pretty}
 .copy .scan{font-size:14px;color:#405973}
@@ -52,7 +55,7 @@ article small{color:#506276}
 @media(max-width:840px){
  .feature,.feature:nth-of-type(even){display:flex;flex-direction:column;gap:28px;padding:40px max(5%,calc((100% - 540px)/2))}
  .copy{width:100%}
- .copy svg{width:84px;height:auto}
+ .copy img{width:126px;height:auto}
  .copy h2{font-size:22px;margin-top:6px}
  .copy p{font-size:16px;margin-top:12px}
  .copy .scan{font-size:13px}
